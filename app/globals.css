@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #FEF9E7;
+  --text-primary: #3A3A3A;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  @apply antialiased;
+}
+
+.gradient-mesh {
+  background: 
+    radial-gradient(at 27% 37%, #6DA34D15 0px, transparent 50%),
+    radial-gradient(at 97% 21%, #F9A82610 0px, transparent 50%),
+    radial-gradient(at 52% 99%, #F36F3815 0px, transparent 50%),
+    radial-gradient(at 10% 29%, #6DA34D15 0px, transparent 50%),
+    radial-gradient(at 97% 96%, #F9A82610 0px, transparent 50%),
+    radial-gradient(at 33% 50%, #F36F3810 0px, transparent 50%),
+    radial-gradient(at 79% 53%, #6DA34D10 0px, transparent 50%);
+}
